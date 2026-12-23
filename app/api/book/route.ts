@@ -162,6 +162,7 @@ export async function POST(req: NextRequest) {
     await transporter.sendMail({
       from: `"Car Rat Protection Bangalore" <${process.env.GMAIL_USER || "prasad22poojary@gmail.com"}>`,
       to: email,
+      replyTo: OWNER_EMAIL,
       subject: "Your booking is confirmed — Car Rat Protection Bangalore",
       html: customerHtml,
     });
